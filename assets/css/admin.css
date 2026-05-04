@@ -1,0 +1,199 @@
+/**
+ * WP Site Migrator — Admin Styles
+ */
+
+/* Environment Banner */
+.sm-env-banner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-left: 4px solid #2271b1;
+    border-radius: 4px;
+    padding: 12px 16px;
+    margin: 16px 0;
+}
+.sm-env-banner.sm-env--staging { border-left-color: #dba617; }
+.sm-env-banner.sm-env--production { border-left-color: #00a32a; }
+.sm-env-banner.sm-env--local { border-left-color: #72aee6; }
+
+.sm-env-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: #f0f0f1;
+    color: #50575e;
+}
+.sm-env-badge.sm-badge--staging { background: #fcf0c3; color: #8b6914; }
+.sm-env-badge.sm-badge--production { background: #d1f5d9; color: #14652e; }
+.sm-env-badge.sm-badge--local { background: #d0e6f7; color: #1e4d7b; }
+
+.sm-env-actions { margin-left: auto; display: flex; gap: 8px; }
+
+/* Dashboard Grid */
+.sm-dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 24px;
+    max-width: 1400px;
+    margin-top: 20px;
+}
+
+.sm-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+.sm-card h2 {
+    margin-top: 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f0f0f1;
+    font-size: 1.2em;
+}
+.sm-card fieldset {
+    margin: 16px 0;
+    padding: 0;
+    border: none;
+}
+.sm-card fieldset label {
+    display: block;
+    padding: 6px 0;
+    cursor: pointer;
+}
+.sm-card fieldset label input[type="checkbox"] { margin-right: 8px; }
+
+/* Passphrase fields */
+#sm-passphrase-field,
+#sm-import-passphrase-field {
+    margin-top: 8px;
+    padding: 12px;
+    background: #f6f7f7;
+    border-radius: 4px;
+}
+#sm-passphrase-field label,
+#sm-import-passphrase-field label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+#sm-passphrase,
+#sm-import-passphrase {
+    width: 100%;
+    max-width: 300px;
+}
+
+/* Progress bar */
+#sm-export-progress { margin-top: 16px; }
+#sm-export-progress progress {
+    width: 100%;
+    height: 24px;
+    border-radius: 4px;
+    appearance: none;
+}
+#sm-export-progress progress::-webkit-progress-bar {
+    background: #f0f0f1;
+    border-radius: 4px;
+}
+#sm-export-progress progress::-webkit-progress-value {
+    background: linear-gradient(90deg, #2271b1, #135e96);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+#sm-progress-text {
+    display: block;
+    margin-top: 8px;
+    color: #50575e;
+    font-size: 13px;
+}
+
+/* Backup list */
+.sm-backup-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+.sm-backup-item:last-child { border-bottom: none; }
+.sm-backup-info { flex: 1; }
+.sm-backup-name { font-weight: 600; color: #1d2327; }
+.sm-backup-meta { color: #787c82; font-size: 12px; margin-top: 2px; }
+.sm-backup-actions { display: flex; gap: 8px; }
+.sm-backup-actions .button-link-delete { color: #b32d2e; cursor: pointer; }
+.sm-backup-actions .button-link-delete:hover { color: #a00; }
+
+.sm-empty-state {
+    text-align: center;
+    padding: 24px;
+    color: #787c82;
+}
+
+/* Plugin dependency list */
+.sm-plugin-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f1;
+    gap: 10px;
+}
+.sm-plugin-item:last-child { border-bottom: none; }
+
+.sm-plugin-status {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+.sm-plugin-status.active { background: #00a32a; }
+.sm-plugin-status.inactive { background: #d63638; }
+.sm-plugin-status.unconfigured { background: #dba617; }
+
+.sm-plugin-info { flex: 1; }
+.sm-plugin-name { font-weight: 600; color: #1d2327; font-size: 13px; }
+.sm-plugin-meta { color: #787c82; font-size: 12px; }
+
+.sm-plugin-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 500;
+    background: #f0f0f1;
+    color: #50575e;
+}
+.sm-plugin-badge.payment { background: #e8f0fe; color: #1a5fba; }
+.sm-plugin-badge.shipping { background: #fef3e0; color: #b56e14; }
+.sm-plugin-badge.analytics { background: #e8f5e9; color: #2e7d32; }
+.sm-plugin-badge.marketing { background: #fce4ec; color: #c62828; }
+.sm-plugin-badge.seo { background: #f3e5f5; color: #6a1b9a; }
+.sm-plugin-badge.email { background: #e0f2f1; color: #00695c; }
+.sm-plugin-badge.security { background: #fff3e0; color: #e65100; }
+.sm-plugin-badge.performance { background: #e3f2fd; color: #1565c0; }
+
+/* Gateway list */
+.sm-gateway-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+.sm-gateway-item:last-child { border-bottom: none; }
+.sm-gateway-name { font-weight: 600; font-size: 13px; }
+.sm-gateway-mode {
+    padding: 2px 10px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+.sm-gateway-mode.live { background: #d1f5d9; color: #14652e; }
+.sm-gateway-mode.test { background: #fcf0c3; color: #8b6914; }
+.sm-gateway-mode.disabled { background: #f0f0f1; color: #787c82; }
